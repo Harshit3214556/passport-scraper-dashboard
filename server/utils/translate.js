@@ -1,4 +1,4 @@
-const translate = require('translate-google-api');
+const { translate } = require('@vitalets/google-translate-api');
 
 // supported languages for translation
 const supportedLanguages = {
